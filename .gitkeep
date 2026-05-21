@@ -1,0 +1,5 @@
+type nul > data\raw\.gitkeep
+type nul > data\processed\.gitkeep
+type nul > outputs\models\.gitkeep
+type nul > outputs\reports\.gitkeep
+type nul > outputs\figures\.gitkeep
